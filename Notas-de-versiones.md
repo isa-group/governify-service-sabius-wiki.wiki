@@ -1,15 +1,15 @@
 En este documento se pueden ver las características desarrolladas en cada una de las versiones del sistema ordenadas de manera que la última versión se muestra en primer lugar. El número de versión desplegada en el sistema se muestra en la parte inferior derecha de la aplicación y debe coincidir con la última versión de este documento.
 > _NOTA IMPORTANTE: Si el número de versión que aparece en el sistema es el correcto pero no aparecen correctamente las mejoras o modificaciones de la versión, es posible que el usuario tenga una versión antigua almacenada en el navegador. Para poder borrar esa copia antigua en el navegador y tener el sistema actualizado con las últimas mejoras y modificaciones de versión, siga los pasos detallados en la [[guía de reinicialización de aplicación](https://www.youtube.com/watch?v=AFHCqx_QKq0)]._
 
-## v2.9.0 (bomberman)
-- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius/wiki/Notas-de-snapshots#ss180530)
+## v2.9.0
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#ss180612)
 - Mejoras principales:
     - En el informe individual, ahora es posible buscar investigadores por nombre (se muestra una lista desplegable actualizada conforme se escribe) (Issues [#535](https://github.com/isa-group/governify-service-sabius/issues/535) y [#516](https://github.com/isa-group/governify-service-sabius/issues/516)).
     - Se ha añadido un formulario para rellenar o actualizar los datos personales (Issue [#432](https://github.com/isa-group/governify-service-sabius/issues/432)).
     - Se ha corregido un error que provocaba que no se pudiera iniciar sesión en algunos casos (Issue [#531](https://github.com/isa-group/governify-service-sabius/issues/531)).
 
-## v2.8.1 (donkey-kong)
-- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius/wiki/Notas-de-snapshots#ss180530)
+## v2.8.1
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#ss180530)
 - Mejoras principales:
     - Se han corregido algunos investigadores que aparecían sin categoría donde más han publicado en algunos años en los informes de grupo (Issue [#502](https://github.com/isa-group/governify-service-sabius/issues/502)).
     - Se ha cambiado el gráfico del informe de grupo: el eje X representa el % de publicaciones en Q1, el eje Y representa el nº de publicaciones y el tamaño del círculo representa el impacto normalizado (Issue [#526](https://github.com/isa-group/governify-service-sabius/issues/526)).
@@ -17,8 +17,8 @@ En este documento se pueden ver las características desarrolladas en cada una d
     - Se han corregido algunos investigadores que mostraban un número de citas "NaN" en el informe individual (Issue [#525](https://github.com/isa-group/governify-service-sabius/issues/525)).
     - Se han corregido algunos caracteres en los nombres de investigadores que se mostraban incorrectamente (tildes, eñes, etc.) (Issue [#495](https://github.com/isa-group/governify-service-sabius/issues/495)).
 
-## 2.7.2 (pacman)
-- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius/wiki/Notas-de-snapshots#ss180530)
+## 2.7.2
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#ss180530)
 - Mejoras principales:
     - Cambios menores y correcciones en el aspecto de la interfaz (Issues [#517](https://github.com/isa-group/governify-service-sabius/issues/517), [#503](https://github.com/isa-group/governify-service-sabius/issues/503), [#487](https://github.com/isa-group/governify-service-sabius/issues/487), [#484](https://github.com/isa-group/governify-service-sabius/issues/484), [#508](https://github.com/isa-group/governify-service-sabius/issues/508) y [#512](https://github.com/isa-group/governify-service-sabius/issues/512))
     - Se ha creado un gráfico en el informe de grupo para mostrar visualmente el número de publicaciones de cada investigador, su impacto normalizado y % de publicaciones en Q1 (Issues [#504](https://github.com/isa-group/governify-service-sabius/issues/504) y [#524](https://github.com/isa-group/governify-service-sabius/issues/524)).
@@ -31,7 +31,7 @@ En este documento se pueden ver las características desarrolladas en cada una d
     - Se han corregido los casos en los que no aparecían valores medios en los informes de grupo cuando no había ningún investigador con publicaciones entre 2013 y 2016 (Issue [#494](https://github.com/isa-group/governify-service-sabius/issues/494)).
 
 ## v2.6.5
-- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius/wiki/Notas-de-snapshots#ss180515)
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#ss180515)
 
 - Mejoras principales:
 
@@ -45,7 +45,7 @@ En este documento se pueden ver las características desarrolladas en cada una d
     - Ahora los errores en los informes de grupos se muestran como una lista desplegable.
 
 ## v2.4.0
-- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius/wiki/Notas-de-snapshots#ss180515)
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#ss180515)
 - Mejoras principales:
     - Se ha incluido un link al navegador de snapshots. (Issue [#421](https://github.com/isa-group/governify-service-sabius/issues/421))
     - Se han añadido links para verificar los ORCIDs en cada autor. (Issue [#409](https://github.com/isa-group/governify-service-sabius/issues/409))
@@ -55,7 +55,7 @@ En este documento se pueden ver las características desarrolladas en cada una d
 - Otras issues resueltas: [#410](https://github.com/isa-group/governify-service-sabius/issues/410).
 
 ## v2.3.1
-- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius/wiki/Notas-de-snapshots#1804)
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#1804)
 - Mejoras principales:
     - Ahora se incluyen en los resultados del Informe de grupo el número de publicaciones y citas del grupo. (Issue [#316](https://github.com/isa-group/governify-service-sabius/issues/316))
     - Cambiado el menú de opciones para que quede de la siguiente forma:
@@ -71,7 +71,7 @@ En este documento se pueden ver las características desarrolladas en cada una d
 - Otras issues resueltas: [#384](https://github.com/isa-group/governify-service-sabius/issues/384), [#366](https://github.com/isa-group/governify-service-sabius/issues/366).
 
 ## v2.3.0
-- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius/wiki/Notas-de-snapshots#1804)
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#1804)
 
 - Mejoras principales:
     - Se ha reemplazado el login social por el inicio de sesión con UVUS.
@@ -83,7 +83,7 @@ En este documento se pueden ver las características desarrolladas en cada una d
 
 
 ## v2.2.2
-- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius/wiki/Notas-de-snapshots#1802)
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#1802)
 - Mejoras principales:
     - Mejoras en el mecanismo de la caché que evita el duplicado de peticiones para co-autores, por lo que los datos de cada publicación se almacenan una sola vez. (Issue [#216](https://github.com/isa-group/governify-service-sabius/issues/216) y [#212](https://github.com/isa-group/governify-service-sabius/issues/212)))
     - Nueva función añadida para añadir grupos de investigadores con un archivo CSV. (Issue [#198](https://github.com/isa-group/governify-service-sabius/issues/198))
@@ -92,7 +92,7 @@ En este documento se pueden ver las características desarrolladas en cada una d
 
 
 ## v2.2-rcd
-- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius/wiki/Notas-de-snapshots#v22rcd---17122017-12-19)
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#v22rcd---17122017-12-19)
 - Mejoras principales:
    - En la pantalla de carga de "Impacto normalizado y porcentaje de publicaciones en Q1 (2013-2016)", cuando se está generando el informe, aparecen los nombres de los autores que están siendo cargados en vez del ORCID. (Issue [#190](https://github.com/isa-group/governify-service-sabius/issues/190))
    - Se realiza el cálculo de PROM para "UE@I3US-Completo" de forma correcta. (Issue [#189](https://github.com/isa-group/governify-service-sabius/issues/189))
