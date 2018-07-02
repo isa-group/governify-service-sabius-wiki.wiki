@@ -1,6 +1,11 @@
 El nombre del snapshot que se está ejecutando en la versión actual, aparece en la esquina inferior derecha de la aplicación, detrás de la fecha de despliegue de la última versión, tal y como aparece en la imagen.
 
 ![](https://github.com/isa-group/governify-service-sabius/blob/alpha/public/img/footer.JPG)
+## ss180627:
+Se ha creado una nueva snapshot a fecha de 27 de junio de 2018, por lo que los datos actualizados aparecen en el siguiente enlace: [Snapshot ss180627](https://snapshots.sabius-alpha.services.governify.io/#!/snapshots/ss180627).
+
+En esta versión, gracias a los datos que tenían en bibliometría se han incorporado un total de 427 nuevos investigadores, 31 de ellos con ORCID.
+
 ## ss180612:
 Se ha creado una nueva snapshot a fecha de 12 de junio de 2018, por lo que los datos actualizados aparecen en el siguiente enlace: [Snapshot ss180612](https://snapshots.sabius.services.governify.io/#!/snapshots/ss180612).
 
