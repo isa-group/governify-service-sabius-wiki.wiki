@@ -1,6 +1,11 @@
 En este documento se pueden ver las características desarrolladas en cada una de las versiones del sistema ordenadas de manera que la última versión se muestra en primer lugar. El número de versión desplegada en el sistema se muestra en la parte inferior derecha de la aplicación y debe coincidir con la última versión de este documento.
 > _NOTA IMPORTANTE: Si el número de versión que aparece en el sistema es el correcto pero no aparecen correctamente las mejoras o modificaciones de la versión, es posible que el usuario tenga una versión antigua almacenada en el navegador. Para poder borrar esa copia antigua en el navegador y tener el sistema actualizado con las últimas mejoras y modificaciones de versión, siga los pasos detallados en la [[guía de reinicialización de aplicación](https://www.youtube.com/watch?v=AFHCqx_QKq0)]._
 
+## v2.12.0
+- [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#ss180627)
+- Mejoras principales:
+    - Cambios y arreglos menores.
+
 ## v2.11.2
 - [Notas de snapshot de esta versión](https://github.com/isa-group/governify-service-sabius-wiki/wiki/Notas-de-snapshots#ss180627)
 - Mejoras principales:
